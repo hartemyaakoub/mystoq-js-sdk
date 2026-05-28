@@ -1,0 +1,19 @@
+{
+  "name": "@mystoq/sdk",
+  "version": "0.1.0",
+  "description": "Official Mystoq JavaScript SDK",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"add tests\" && exit 0"
+  },
+  "keywords": ["mystoq", "ecommerce", "cod", "algeria"],
+  "author": "Hartem Yaakoub <yaakoub.hartem.mhsi@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://mystoq.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hartemyaakoub/mystoq-js-sdk.git"
+  }
+}
